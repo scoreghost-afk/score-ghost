@@ -1,0 +1,16 @@
+[
+ {"id": "t_arg", "name": "Argentina", "type": "Nation", "rarity": "Common"},
+ {"id": "t_fra", "name": "France", "type": "Nation", "rarity": "Common"},
+ {"id": "t_bra", "name": "Brazil", "type": "Nation", "rarity": "Common"},
+ 
+ {"id": "t_messi", "name": "Messi", "type": "Player", "rarity": "Legendary"},
+ {"id": "t_mbappe", "name": "Mbappé", "type": "Player", "rarity": "Epic"},
+ {"id": "t_maradona", "name": "Maradona", "type": "Player", "rarity": "Legendary"},
+
+ {"id": "t_1986", "name": "1986", "type": "Year", "rarity": "Epic"},
+ {"id": "t_2018", "name": "2018", "type": "Year", "rarity": "Common"},
+ {"id": "t_2022", "name": "2022", "type": "Year", "rarity": "Common"},
+
+ {"id": "t_champ", "name": "Champion", "type": "Glory", "rarity": "Rare"},
+ {"id": "t_var", "name": "VAR Review", "type": "Power", "rarity": "Rare"}
+]

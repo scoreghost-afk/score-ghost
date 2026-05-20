@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Hand of God Era",
+    "requiredTileIds": ["t_maradona", "t_arg", "t_1986"],
+    "points": 120
+  },
+  {
+    "name": "2022 Qatar Glory",
+    "requiredTileIds": ["t_arg", "t_messi", "t_2022", "t_champ"],
+    "points": 50
+  },
+  {
+    "name": "French Revolution",
+    "requiredTileIds": ["t_fra", "t_mbappe", "t_2018", "t_champ"],
+    "points": 50
+  }
+]

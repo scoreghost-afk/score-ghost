@@ -1,0 +1,51 @@
+[
+  {
+    "id": "q1",
+    "text": "Who won the Golden Ball award at the 2022 World Cup?",
+    "options": ["Kylian Mbappé", "Luka Modrić", "Lionel Messi", "Cristiano Ronaldo"],
+    "correctAnswer": "Lionel Messi",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q2",
+    "text": "Which country has won the most FIFA World Cup titles?",
+    "options": ["Germany", "Italy", "Argentina", "Brazil"],
+    "correctAnswer": "Brazil",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q3",
+    "text": "What is the traditional color of the Italian national team home jersey?",
+    "options": ["Red", "Blue", "Green", "White"],
+    "correctAnswer": "Blue",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q6",
+    "text": "Who scored the famous 'Hand of God' goal in 1986?",
+    "options": ["Pelé", "Diego Maradona", "Johan Cruyff", "Zinedine Zidane"],
+    "correctAnswer": "Diego Maradona",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "q11",
+    "text": "Which goalkeeper won the Golden Glove at the 2022 tournament?",
+    "options": ["Emiliano Martínez", "Hugo Lloris", "Dominik Livaković", "Yassine Bounou"],
+    "correctAnswer": "Emiliano Martínez",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q15",
+    "text": "Which structural change was introduced to the World Cup format for the 2026 edition?",
+    "options": ["Expansion to 48 teams", "No group stage draws", "Two hosting continents", "Elimination of extra time"],
+    "correctAnswer": "Expansion to 48 teams",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q18",
+    "text": "PENALTY: What was the exact final score when Germany defeated Brazil in the 2014 semi-final?",
+    "options": ["5-0", "7-1", "6-1", "4-1"],
+    "correctAnswer": "7-1",
+    "difficulty": "Hard"
+  }
+]
